@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Girijesh Prasad": {},
+    "Sujit Roy": {},
+    "Haider Raza": {},
+    "Dheeraj Rathee": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.14176652.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001238",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001238",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "InvestNI"
+    },
+    {
+      "funder_name": "ESRC"
+    },
+    {
+      "funder_name": "DST-UKIERI",
+      "award_number": "DST-UKIERI-2016-17-0128"
+    }
+  ],
+  "title": "MEG_BIDS (Prasad et al., 2021)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "81.71 GB (69 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A 306-channel magnetoencephalography (MEG) dataset from 17 healthy participants, each recorded in two sessions on different days, for motor and cognitive imagery-based brain-computer interface (BCI) research. Recordings were acquired with an Elekta Neuromag system, along with EOG and ECG channels and head position tracking. The data are organised in BIDS format.",
+  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) in a magnetically shielded room at the Northern Ireland Functional Brain Mapping Facility, Ulster University. Signals were filtered online at 0.01-300 Hz and sampled at 1 kHz. Fiducials, five HPI coils and additional scalp points were digitized with a Fastrak Polhemus system. Horizontal and vertical EOG and EKG were recorded, with continuous head position estimation.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "cognitive imagery"
+    },
+    {
+      "term": "MEG"
+    }
+  ],
+  "source_hash": "86a6569366ff80edf0da649dc2a38e1d7d331ff34133ef1b898c7642aff1a4cd"
+}
