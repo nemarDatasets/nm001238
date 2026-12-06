@@ -1,0 +1,8 @@
+{
+	"HeadCoilCoordinateSystem": "ElektaNeuromag",
+	"HeadCoilCoordinateSystemDescription": "Neuromag head coordinates, orientation RAS, origin between the ears",
+	"HeadCoilCoordinateUnits": "cm",
+	"MEGCoordinateSystem": "ElektaNeuromag",
+	"MEGCoordinateSystemDescription": "Neuromag head coordinates, orientation RAS, origin between the ears",
+	"MEGCoordinateUnits": "cm"
+}

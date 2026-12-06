@@ -1,0 +1,48 @@
+Rathee, Dheeraj., Raza, Haider., Roy, Sujit., and Prasad., Girijesh. A magnetoencephalography dataset for motor and cognitive imagery-based brain-computer interface. Scientific Data. 2021;
+
+
+DESCRIPTION
+
+# MEG_BIDS (Prasad et al., 2021)
+
+## What this dataset is
+
+BIDS (raw) MEG dataset: MEG_BIDS. This deposit contains 17 participant(s); 2 session label(s); 34 MEG recording(s); task(s): bcimici. Source record: https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652.
+    - 17 healthy participants (two sessions for each participant recorded on different days)
+
+# MEG acquisition
+
+    - MEG data were recorded with a 306-channel (102 magnetometers and 204 planar gradiometers) Elekta Neuromag system (Elekta Oy, Helsinki,Finland)
+    - Recorded at the Northern Ireland Functional Brain Mapping (NIFBM) Facility of the Intelligent Systems Research Centre, Ulster University.
+    - Elekta Neuromag system (Elekta Oy, Helsinki, Finland) is installed with MaxShield system which is a high-performance magnetic shielding system designed and optimised for bioelectromagnetic measurements using Elekta Neuromag. The system consists of a structurally optimal magnetically shielded room with internal active shielding.
+    - All the participants were screened for any metallic foreign substance e.g. jewellery, coins, keys or any other ferromagnetic material before entering the magnetically shielded room.
+    - The standard fiducial landmarks (left and right pre-auricular points and Nasion), five head position indicator (HPI) coils (placed over scalp), and the additional reference points over the scalp were digitized (Fastrak Polhemus system) to store information about the participant's head position, orientation, and shape. 
+    - In addition, ocular and cardiac activities were recorded with two sets of bipolar electrooculogram (EOG) electrodes (horizontal-EOG and vertical-EOG) and one set of electrocardiogram (EKG) electrodes, respectively
+    - The MEG signals were filtered at a bandwidth of 0.01-300 Hz (online) and sampled at the rate of 1 kHz during the acquisition itself.
+    - Continuous head position estimation was started after 20 s of raw data recording and kept running for the rest of the acquisition period. 
+    - The original MEG dataset was acquired from all 306 sensors (204 gradiometers and 102 magnetometers) during two different sessions
+
+The data in this dataset has been organised according to the BIDS specifications (Brain Imaging Data Structure, http://bids.neuroimaging.io) and Matlab compatible (.mat) file at the repository.
+
+The codes to reproduce the results are available at GitHub: https://github.com/sagihaider/MEGBCI2020.git  
+
+## Header anonymisation
+
+In 34 FIF recording(s) the header fields subject information, measurement date, experimenter, description and project name were removed with MNE-Python and re-read from the rewritten files to confirm; the signal data are unchanged.
+
+## Citation and contact
+
+Girijesh Prasad, Sujit Roy, Haider Raza, Dheeraj Rathee. "MEG_BIDS". https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: none. No ethics statement was found in the source record or its publication.
+
+## At a glance
+
+- 17 participant(s); 2 session(s); 34 MEG recording(s); task(s): bcimici; device (sidecar): Neuromag/Elekta/Megin; sampling 1000 Hz (conversion is signal-identical; details in Conversion above).
