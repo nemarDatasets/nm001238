@@ -32,7 +32,7 @@ In 34 FIF recording(s) the header fields subject information, measurement date, 
 
 ## Citation and contact
 
-Girijesh Prasad, Sujit Roy, Haider Raza, Dheeraj Rathee. "MEG_BIDS". https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652. This deposit is a signal-identical BIDS conversion of that release.
+Girijesh Prasad, Sujit Roy, Haider Raza, Dheeraj Rathee. "MEG_BIDS". https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Conversion
 
@@ -45,4 +45,4 @@ Packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 17 participant(s); 2 session(s); 34 MEG recording(s); task(s): bcimici; device (sidecar): Neuromag/Elekta/Megin; sampling 1000 Hz (conversion is signal-identical; details in Conversion above).
+- 17 participant(s); 2 session(s); 34 MEG recording(s); task(s): bcimici; device (sidecar): Neuromag/Elekta/Megin; sampling 1000 Hz (conversion is converted from upstream recordings; details in Conversion above).
