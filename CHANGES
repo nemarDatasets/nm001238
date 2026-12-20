@@ -1,4 +1,11 @@
-1.0.1 2026-12-06
+1.0.2	2026-12-20
+  - added EthicsApprovals (Ulster University Research Ethics Committee) to dataset_description.json.
+  - added the Rathee et al. (2021) DOI to ReferencesAndLinks.
+  - added LICENSE file with the official NEMAR CC0-1.0 text.
+  - renamed README to README.md and rewrote it with corrected counts, channel totals and file organisation.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
+1.0.1	2026-12-06
   - aligned README H1 title with dataset Name.
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,5 +15,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Prepared clean BIDS release via nemar-digestion-framework (CC0-1.0, verified ethics, privacy-sanitized).

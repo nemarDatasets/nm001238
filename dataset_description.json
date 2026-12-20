@@ -15,9 +15,13 @@
   "Sponsorship": "InvestNI, DST-UKIERI, ESRC",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
+  "EthicsApprovals": [
+    "The experimental procedures were approved by the University Research Ethics Committee of the Ulster University, Northern Ireland, UK. All research procedures were carried out in accordance with approved institutional guidelines and regulations and guidelines of the Helsinki declaration."
+  ],
   "ReferencesAndLinks": [
-    "https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652"
+    "https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652",
+    "https://doi.org/10.1038/s41597-021-00899-7"
   ],
   "SourceDatasets": [
     {
