@@ -1,3 +1,9 @@
+1.0.3	2026-12-20
+  - sub-2/ses-1/meg/sub-2_ses-1_task-bcimici_meg.json: EOGChannelCount 2 and ECGChannelCount 1 now match channels.tsv (previously 0 and 0). This correction was committed with 1.0.2; 1.0.3 changes no data files.
+  - README.md: removed the known-inconsistency note on sub-2/ses-1; states the channel counts for all 34 primary recordings (MEG 306, EOG 2, ECG 1, MiscChannelCount 12; 322 rows in channels.tsv).
+  - README.md: sessions stated as 34 (2 per participant); auxiliary file pattern corrected to _anon_sub-*_ses-*_task-bcimici_meg-1.fif.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2	2026-12-20
   - added EthicsApprovals (Ulster University Research Ethics Committee) to dataset_description.json.
   - added the Rathee et al. (2021) DOI to ReferencesAndLinks.
@@ -16,4 +22,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0	2026-12-06
-  - Prepared clean BIDS release via nemar-digestion-framework (CC0-1.0, verified ethics, privacy-sanitized).
+  - Initial BIDS conversion (CC0-1.0, verified ethics, privacy-sanitized).

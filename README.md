@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-MEG_BIDS is a BIDS raw MEG dataset of 17 healthy participants, each recorded in two sessions on different days, during motor and cognitive imagery tasks for brain-computer interface research. It contains 17 participants (`sub-1` to `sub-20`, with some IDs omitted), 34 sessions (2 sessions per participant) (`ses-1`, `ses-2`), 34 primary BIDS MEG recordings (task `bcimici`), and 34 auxiliary `_anon_sub-*_meg-1.fif` files that `.bidsignore` lists. Source record: https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652.
+MEG_BIDS is a BIDS raw MEG dataset of 17 healthy participants, each recorded in two sessions on different days, during motor and cognitive imagery tasks for brain-computer interface research. It contains 17 participants (`sub-1` to `sub-20`, with some IDs omitted), 34 sessions (2 sessions per participant) (`ses-1`, `ses-2`), 34 primary BIDS MEG recordings (task `bcimici`), and 34 auxiliary `_anon_sub-*_ses-*_task-bcimici_meg-1.fif` files that `.bidsignore` lists. Source record: https://springernature.figshare.com/articles/dataset/MEG_BIDS/14176652.
 
 ## MEG acquisition
 
@@ -16,9 +16,7 @@ The data are organised according to the BIDS specification (http://bids.neuroima
 
 ## Channels
 
-Each `*_channels.tsv` file lists 322 channels in `*_channels.tsv` (321 non-trigger channels in `*_meg.json`: 306 MEG + 12 MISC + 2 EOG + 1 ECG, plus 1 trigger channel `STI101`): 306 MEG (204 `MEGGRADPLANAR`, 102 `MEGMAG`), 2 EOG, 1 ECG, 12 MISC and 1 TRIG. The sampling frequency is 1000 Hz in every sidecar.
-
-Known inconsistency: the sidecar `sub-2/ses-1/meg/sub-2_ses-1_task-bcimici_meg.json` reports `EOGChannelCount: 0` and `ECGChannelCount: 0`, while its `channels.tsv` lists 2 EOG and 1 ECG channels. The `channels.tsv` file is the reference for that recording.
+Each `*_channels.tsv` file lists 322 rows: 306 MEG (204 `MEGGRADPLANAR`, 102 `MEGMAG`), 2 EOG, 1 ECG, 12 MISC (11 `IAS*` internal active shielding channels and `SYS201`) and 1 TRIG (`STI101`). In all 34 primary recordings, including `sub-2/ses-1`, the sidecar `*_meg.json` reports `MEGChannelCount: 306`, `EOGChannelCount: 2`, `ECGChannelCount: 1` and `MiscChannelCount: 12` (321 typed channels). Its `TriggerChannelCount` is 0, so the trigger channel `STI101` is listed in `channels.tsv` but not counted in the sidecar. The sampling frequency is 1000 Hz in every sidecar.
 
 ## Header anonymisation
 
@@ -55,7 +53,7 @@ The recordings are packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecar
 
 ## At a glance
 
-- 17 participants; 2 sessions; 34 primary MEG recordings (task `bcimici`), plus 34 auxiliary files.
+- 17 participants; 34 sessions (2 per participant); 34 primary MEG recordings (task `bcimici`), plus 34 auxiliary files.
 - Device (sidecar): Neuromag/Elekta/Megin, 306 MEG channels, 322 channels in total.
 - Sampling frequency: 1000 Hz.
-- Version: 1.0.2.
+- Version: 1.0.3.
