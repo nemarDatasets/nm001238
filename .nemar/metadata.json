@@ -2,14 +2,18 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG_BIDS (Prasad et al., 2021)",
-  "description": "A 306-channel Elekta Neuromag magnetoencephalography (MEG) dataset from 17 healthy participants, each recorded in two sessions on different days, for motor and cognitive imagery-based brain-computer interface (BCI) research. The recordings include EOG and EKG channels and head position tracking, and are organized according to BIDS. They were collected at the Northern Ireland Functional Brain Mapping Facility, Ulster University.",
-  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) in a magnetically shielded room, sampled at 1 kHz with online filtering at 0.01-300 Hz. Fiducials, five HPI coils and additional scalp points were digitized with a Fastrak Polhemus system. Horizontal and vertical EOG and EKG were recorded simultaneously, and continuous head position estimation began 20 s after recording started.",
+  "description": "A BIDS-formatted raw magnetoencephalography (MEG) dataset from 17 healthy participants, each recorded in two sessions on different days, during motor and cognitive imagery tasks. It was collected for brain-computer interface (BCI) research using a 306-channel Elekta Neuromag system, with simultaneous EOG and ECG. The dataset supports development and evaluation of MEG-based BCI decoding methods.",
+  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) in a magnetically shielded room at the Northern Ireland Functional Brain Mapping Facility, Ulster University. Fiducials, five HPI coils and scalp points were digitised with a Fastrak Polhemus system. Horizontal and vertical EOG and one ECG channel were recorded alongside the MEG. Signals were filtered online at 0.01-300 Hz and sampled at 1 kHz.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Girijesh Prasad": {},
+    "Girijesh Prasad": {
+      "orcid": "0000-0003-3284-9589"
+    },
     "Sujit Roy": {},
-    "Haider Raza": {},
+    "Haider Raza": {
+      "orcid": "0000-0002-3955-0144"
+    },
     "Dheeraj Rathee": {}
   },
   "keywords": [
@@ -29,13 +33,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
     },
     {
+      "term": "MEG"
+    },
+    {
       "term": "motor imagery"
     },
     {
       "term": "cognitive imagery"
-    },
-    {
-      "term": "MEG"
     }
   ],
   "related_identifiers": [
@@ -52,6 +56,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001238",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-021-00899-7",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -78,8 +87,9 @@
   "formats": [
     ".fif",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "439b92d4b9d93132f5ef9776f4e32e1706fcba5259e0f2d74bdf1ac069abf3d1"
+  "source_hash": "dce7157e4172a4f4fd59a1de5bf926dd5f249ab0e593c8dfdfcf7b0ed92235fb"
 }
