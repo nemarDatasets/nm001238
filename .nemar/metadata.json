@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MEG_BIDS (Prasad et al., 2021)",
-  "description": "A raw BIDS-formatted magnetoencephalography (MEG) dataset from 17 healthy participants, each recorded in two sessions on different days, during motor and cognitive imagery tasks for brain-computer interface (BCI) research. Recordings were acquired with a 306-channel Elekta Neuromag system at 1 kHz alongside EOG and ECG. The dataset is a BIDS conversion of the original figshare release accompanying the Scientific Data publication.",
-  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) in a magnetically shielded room at the Northern Ireland Functional Brain Mapping Facility, Ulster University. Fiducials, five HPI coils and scalp points were digitised with a Fastrak Polhemus system, and horizontal/vertical EOG and ECG were recorded. Signals were filtered online at 0.01-300 Hz and sampled at 1 kHz.",
+  "description": "A raw BIDS-formatted magnetoencephalography (MEG) dataset from 17 healthy participants, each recorded in two sessions on separate days, during motor and cognitive imagery tasks for brain-computer interface (BCI) research. Data were acquired with a 306-channel Elekta Neuromag system at the Northern Ireland Functional Brain Mapping Facility, Ulster University, with concurrent EOG and ECG recordings. The dataset is a BIDS conversion of the original figshare release.",
+  "methods_description": "MEG was recorded with a 306-channel Elekta Neuromag system (102 magnetometers, 204 planar gradiometers) in a magnetically shielded room, sampled at 1 kHz with online filtering at 0.01-300 Hz. Fiducials, five HPI coils and additional scalp points were digitised with a Fastrak Polhemus system. Horizontal and vertical EOG and one ECG channel were recorded alongside the MEG.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,9 +23,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "MEG"
-    },
-    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
@@ -37,7 +34,7 @@
       "term": "cognitive imagery"
     },
     {
-      "term": "BIDS"
+      "term": "MEG"
     }
   ],
   "related_identifiers": [
@@ -84,10 +81,11 @@
   ],
   "formats": [
     ".fif",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f93fd50647da8d2d36ad78be5c868b25adb61d103add6387673a34b660f827e1"
+  "source_hash": "335db7a4caa42ffd5d31cda8e398c0da1d56741425de2c0c457348c20ec92b13"
 }
