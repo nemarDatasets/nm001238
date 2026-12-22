@@ -16,25 +16,26 @@ The data are organised according to the BIDS specification (http://bids.neuroima
 
 ## Channels
 
-Each `*_channels.tsv` file lists 322 rows: 306 MEG (204 `MEGGRADPLANAR`, 102 `MEGMAG`), 2 EOG, 1 ECG, 12 MISC (11 `IAS*` internal active shielding channels and `SYS201`) and 1 TRIG (`STI101`). In all 34 primary recordings, including `sub-2/ses-1`, the sidecar `*_meg.json` reports `MEGChannelCount: 306`, `EOGChannelCount: 2`, `ECGChannelCount: 1` and `MiscChannelCount: 12` (321 typed channels). Its `TriggerChannelCount` is 0, so the trigger channel `STI101` is listed in `channels.tsv` but not counted in the sidecar. The sampling frequency is 1000 Hz in every sidecar.
+In 33 of the 34 sessions, each `*_channels.tsv` file lists 322 rows: 306 MEG (204 `MEGGRADPLANAR`, 102 `MEGMAG`), 2 EOG (`EOG001`, `EOG002`), 1 ECG (`ECG003`), 12 MISC (11 `IAS*` internal active shielding channels and `SYS201`) and 1 TRIG (`STI101`), and the sidecar `*_meg.json` reports `MEGChannelCount: 306`, `EOGChannelCount: 2`, `ECGChannelCount: 1` and `MiscChannelCount: 12` (321 typed channels, with `TriggerChannelCount: 0` so `STI101` is listed in `channels.tsv` without being counted in the sidecar). In `sub-2/ses-1`, the FIF recording and `sub-2_ses-1_task-bcimici_channels.tsv` contain 319 channels (306 MEG, 12 MISC and 1 TRIG `STI101`; no EOG or ECG channels are recorded), and `sub-2_ses-1_task-bcimici_meg.json` accordingly reports `MEGChannelCount: 306`, `EOGChannelCount: 0`, `ECGChannelCount: 0` and `MiscChannelCount: 12` (318 typed channels, `TriggerChannelCount: 0`). The sampling frequency is 1000 Hz in every recording and sidecar.
 
 ## Header anonymisation
 
-In 34 FIF recordings the header fields subject information, measurement date, experimenter, description and project name were removed with MNE-Python and re-read from the rewritten files to confirm. The signal data are unchanged.
+All 68 `.fif` files (the 34 primary `sub-*_ses-*_task-bcimici_meg.fif` files and their 34 split continuation `_anon_sub-*_ses-*_task-bcimici_meg-1.fif` files referenced when recordings exceed the ~2 GiB FIF split limit; combined duration 18.3342 h across the 34 sessions at 1000 Hz) have `subject_info`, `meas_date`, `meas_id.secs`, `experimenter`, `description` and `proj_name` cleared/zeroed, and passed automated header screening with 0 findings. The signal data are unchanged.
 
 ## File organisation
 
-- Root: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`, `.bidsignore`.
-- `sub-*/ses-*/sub-*_ses-*_scans.tsv`: one row per session, pointing to the MEG file.
+- Root: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`, `.bidsignore`, `.gitattributes`.
+- `derivatives/neuralreport/`: `report.html`, `summary.json`, `README.md`, `dataset_description.json` (lightweight MEG quality-control report).
+- `sub-*/ses-*/sub-*_ses-*_scans.tsv`: one row per session (`acq_time: n/a`), pointing to the MEG file.
 - `sub-*/ses-*/meg/`:
-  - `sub-*_ses-*_task-bcimici_coordsystem.json`
+  - `sub-*_ses-*_coordsystem.json`
   - `sub-*_ses-*_task-bcimici_channels.tsv`
   - `sub-*_ses-*_task-bcimici_events.tsv`
   - `sub-*_ses-*_task-bcimici_meg.fif`
   - `sub-*_ses-*_task-bcimici_meg.json`
-  - `_anon_sub-*_ses-*_task-bcimici_meg-1.fif` (auxiliary file listed in `.bidsignore`)
+  - `_anon_sub-*_ses-*_task-bcimici_meg-1.fif` (split continuation FIF file listed in `.bidsignore`)
 
-The repository holds 68 `.fif` files in total: 34 primary recordings and 34 auxiliary files.
+The repository holds 68 `.fif` files in total: 34 primary files and 34 split continuation files.
 
 ## Citation and contact
 
@@ -53,7 +54,7 @@ The recordings are packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecar
 
 ## At a glance
 
-- 17 participants; 34 sessions (2 per participant); 34 primary MEG recordings (task `bcimici`), plus 34 auxiliary files.
-- Device (sidecar): Neuromag/Elekta/Megin, 306 MEG channels, 322 channels in total.
+- 17 participants (`sub-1` to `sub-20`, omitting `sub-5`, `sub-8`, `sub-10`); 34 sessions (2 per participant); 34 primary MEG recordings (task `bcimici`) plus 34 split continuation FIF files (68 `.fif` files total; 18.3342 h combined duration).
+- Device (sidecar): Neuromag/Elekta/Megin, 306 MEG channels, 318 typed (319 total) channels in `sub-2/ses-1` and 321 typed (322 total) channels in the other 33 sessions.
 - Sampling frequency: 1000 Hz.
-- Version: 1.0.3.
+- Version: 1.0.4.

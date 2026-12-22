@@ -1,7 +1,4 @@
 name	type	units	sampling_frequency	description	low_cutoff	high_cutoff	notch	software_filters	status	status_description
-EOG001	EOG	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-EOG002	EOG	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a
-ECG003	ECG	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a
 IASX+	MISC	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a
 IASX-	MISC	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a
 IASY+	MISC	V	1000	n/a	n/a	n/a	n/a	n/a	n/a	n/a

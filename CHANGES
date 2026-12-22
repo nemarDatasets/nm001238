@@ -1,3 +1,9 @@
+1.0.4	2026-12-22
+  - sub-2/ses-1/meg/sub-2_ses-1_task-bcimici_channels.tsv and _meg.json: aligned to the 319 channels actually present in sub-2_ses-1_task-bcimici_meg.fif (306 MEG, 12 MISC, 1 TRIG; EOGChannelCount=0, ECGChannelCount=0; removed phantom EOG001, EOG002, ECG003 rows).
+  - README.md: fixed coordsystem sidecar pattern (sub-*_ses-*_coordsystem.json), documented the 318/319 vs 321/322 channel counts, all 68 header-verified FIF files (34 primary + 34 split continuation files), and derivatives/neuralreport/.
+  - Added .gitattributes and generated regular-Git derivatives/neuralreport/ (report.html and summary.json).
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3	2026-12-20
   - sub-2/ses-1/meg/sub-2_ses-1_task-bcimici_meg.json: EOGChannelCount 2 and ECGChannelCount 1 now match channels.tsv (previously 0 and 0). This correction was committed with 1.0.2; 1.0.3 changes no data files.
   - README.md: removed the known-inconsistency note on sub-2/ses-1; states the channel counts for all 34 primary recordings (MEG 306, EOG 2, ECG 1, MiscChannelCount 12; 322 rows in channels.tsv).
